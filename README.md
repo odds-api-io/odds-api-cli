@@ -56,7 +56,7 @@ Global options:
 odds-api events --sport basketball --league usa-nba --status live
 
 # Totals odds from two bookmakers
-odds-api odds 123456 --bookmakers Bet365,DraftKings --market Totals
+odds-api odds 123456 --bookmakers Bet365,FanDuel --market Totals
 
 # Top 10 value bets on Bet365 for MLB
 odds-api value-bets --bookmaker Bet365 --sport baseball --league usa-mlb --limit 10
@@ -70,7 +70,7 @@ odds-api arbitrage --bookmakers Bet365,FanDuel,Unibet --json | jq '.[0]'
 
 ## Sports and bookmakers
 
-37 sports, including football (soccer), basketball, American football, baseball, ice hockey, tennis and esports, with odds from 500+ bookmakers such as Bet365, DraftKings, FanDuel, Betfair and Unibet. See the [full coverage list](https://odds-api.io/sportsbooks#coverage).
+37 sports, including football (soccer), basketball, American football, baseball, ice hockey, tennis and esports, with odds from 500+ bookmakers such as Bet365, FanDuel, BetMGM, Betfair and Unibet. See the [full coverage list](https://odds-api.io/sportsbooks#coverage).
 
 ## Documentation
 
