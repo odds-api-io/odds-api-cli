@@ -92,3 +92,5 @@ npm test
 ## License
 
 [MIT](LICENSE)
+
+Odds-API.io is an independent data service, not affiliated with, endorsed or sponsored by any bookmaker. Bookmaker names identify the source of the prices and belong to their owners.
