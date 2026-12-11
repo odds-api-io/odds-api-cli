@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-11)
+
+- Docs: bookmaker trademark notice. Metadata: drop bookmaker brand keywords.
+
 ## 0.1.5 (2026-12-08)
 
 - Docs: updated the bookmaker names used in the README examples, and the package keywords. Coverage is now 37 sports.
